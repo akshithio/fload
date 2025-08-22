@@ -1,0 +1,27 @@
+[package]
+name = "fload"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name <your.email@example.com>"]
+description = "A command-line tool to easily load local fonts into your projects"
+license = "MIT"
+repository = "https://github.com/yourusername/fload"
+homepage = "https://github.com/yourusername/fload"
+documentation = "https://github.com/yourusername/fload#readme"
+keywords = ["fonts", "cli", "web-development", "typography", "tools"]
+categories = ["command-line-utilities", "development-tools"]
+readme = "README.md"
+
+[[bin]]
+name = "fload"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.0", features = ["derive"] }
+walkdir = "2.3"
+regex = "1.7"
+anyhow = "1.0"
+dirs = "5.0"
+
+[dev-dependencies]
+tempfile = "3.0"
